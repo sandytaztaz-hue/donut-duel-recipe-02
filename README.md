@@ -9,7 +9,7 @@ Golden Hour Rings — a complete beginner-friendly recipe for 1 kg of high-prote
 ## Run it
 
 ```sh
-cat recipe.md
+node main.ts
 ```
 
 ---
